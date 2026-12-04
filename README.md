@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdallah-saeed-6433a31a2"><img src="https://img.shields.io/badge/LinkedIn-Abdallah%20Saeed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://abdallah-saeed-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-8f1329?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/abdallah-saeed-6433a31a2"><img src="https://img.shields.io/badge/LinkedIn-Abdallah%20Saeed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:abdallahsaeed177@gmail.com"><img src="https://img.shields.io/badge/Email-abdallahsaeed177%40gmail.com-e8b64c?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
 </p>
 
@@ -73,4 +74,4 @@ An ASP.NET Core API with SQLite powers a React 19 + Tauri 2 desktop app and a Fl
 
 ---
 
-<p align="center"><i>That's a wrap. Let's build something together.</i></p>
+<p align="center"><i>That's a wrap. See the full cut on my <a href="https://abdallah-saeed-portfolio.vercel.app/">portfolio</a>.</i></p>
